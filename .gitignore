@@ -1,0 +1,13 @@
+# Compiled Java output
+bin/
+out/
+build/
+*.class
+
+# Local banking data
+accounts.txt
+
+# Local IDE and operating system files
+.metadata/
+.DS_Store
+Thumbs.db
